@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox 
+xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.desktopapp.app.CalculatorController"
+spacing="10" alignment="CENTER">
+
+    <TextField fx:id="display" editable="false" prefWidth="200" style="-fx-font-size:18px;"/>
+    <GridPane hgap="5" vgap="5">
+
+    <Button text="7" onAction="#handleNumber" />
+    <Button text="8" onAction="#handleNumber" GridPane.columnIndex="1"/>
+    <Button text="9" onAction="#handleNumber" GridPane.columnIndex="2" />
+    <Button text="/" onAction="#handleOperator" GridPane.columnIndex="3" />
+
+    <Button text="4" onAction="#handleNumber" GridPane.rowIndex="1" />
+    <Button text="5" onAction="#handleNumber" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    <Button text="6" onAction="#handleNumber" GridPane.rowIndex="1" GridPane.columnIndex="2" />
+    <Button text="*" onAction="#handleOperator" GridPane.rowIndex="1" GridPane.columnIndex="3" />
+
+    <Button text="1" onAction="#handleNumber" GridPane.rowIndex="2" />
+    <Button text="2" onAction="#handleNumber" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    <Button text="3" onAction="#handleNumber" GridPane.rowIndex="2" GridPane.columnIndex="2" />
+    <Button text="-" onAction="#handleOperator" GridPane.rowIndex="2" GridPane.columnIndex="3" />
+
+    <Button text="0" onAction="#handleNumber" GridPane.rowIndex="3" />
+    <Button text="C" onAction="#handleClear" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    <Button text="=" onAction="#handleEquals" GridPane.rowIndex="3" GridPane.columnIndex="2" />
+    <Button text="+" onAction="#handleOperator" GridPane.rowIndex="3" GridPane.columnIndex="3" />
+
+    </GridPane >
+
+</VBox>
